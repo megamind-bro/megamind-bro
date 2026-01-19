@@ -1,6 +1,6 @@
 ## Hi there 👋
 👋 Hey there! I’m a Python developer with a passion for playful problem-solving and creative tech!  
-Currently, I’m inspired into building cool things by Microsoft's  **[VibeVoice](https://github.com/microsoft/VibeVoice.git)**, where voice, AI, and user experience meet.
+Currently, I’m inspired into building cool things like Microsoft's  **[VibeVoice](https://github.com/microsoft/VibeVoice.git)**, where voice, AI, and user experience meet.
 
 🛠️ My journey includes:
 - **Cisco Certifications:**  
